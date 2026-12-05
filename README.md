@@ -1,7 +1,7 @@
 # 🔐 PasswordGenerator for Windows
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.0.0-brightgreen?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.0.1-brightgreen?style=for-the-badge)
 ![Creator](https://img.shields.io/badge/Created%20by-Panda--Creator-black?style=for-the-badge)
 
 A fast, standalone Windows desktop application for generating strong, secure passwords offline. Available as both a standard Windows installer and a portable version that requires no installation.
