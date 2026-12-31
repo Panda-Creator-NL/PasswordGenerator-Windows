@@ -22,7 +22,7 @@ A fast, standalone Windows desktop application for generating strong, secure pas
 Choose the version that best fits your needs:
 
 ### Option 1: Windows Installer (Recommended)
-1. Download [`Password Generator Setup 1.0.0.exe`](./Password%20Generator%20Setup%201.0.0.exe) (or grab it from the [Releases](https://github.com/Panda-Creator-NL/PasswordGenerator-Windows/releases) page).
+1. Download [`Password Generator Setup 1.0.1.exe`](./Password%20Generator%20Setup%201.0.1.exe) (or grab it from the [Releases](https://github.com/Panda-Creator-NL/PasswordGenerator-Windows/releases) page).
 2. Run the setup file and follow the installation wizard.
 3. Launch **PasswordGenerator** from your Desktop or Start Menu.
 
